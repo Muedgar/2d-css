@@ -94,7 +94,49 @@
             background: linear-gradient(var(--skin) 50%, var(--mouth) 0);
             overflow: hidden;
         }
+
+        .mouth::after,
+        .mouth::before {
+            width: 8%;
+            height: 15%;
+            background: var(--fang);
+            border-radius: 0 0 0 100%;
+            top: 63%;
+            left: 20%;
+            abackground: linear-gradient(var(--fang) 70%, var(--blood));
+        }
+
+        .mouth::after {
+            left: auto;
+            right: 20%;
+            transform: scaleX(-1);
+        }
+
+        .tongue {
+            width: 80%;
+            height: 70%;
+            bottom: 0;
+            left: 50%;
+            background: var(--blood);
+            border-radius: 50%;
+            transform: translate(-50%, 80%);
+            box-shadow: 0 -7.75vmin 0 -5.5vmin var(--mouth), 0 -5vmin 0 -3.5vmin;
+        }
+
+        .nose {
+            width: 20%;
+            height: 30%;
+            background: #f007;
+            top: 38%;
+            left: 50%;
+            transform: translate(-50%, 0);
+            border-radius: 100% / 150% 150% 60% 60%;
+            background: var(--shadow);
+        }
         
+        .eye {
+            
+        }
     </style>
 </head>
 <body>
